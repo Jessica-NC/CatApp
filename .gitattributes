@@ -1,0 +1,12 @@
+# Normaliza fim de linha no repositorio e mantem os scripts do Gradle funcionando em qualquer sistema
+* text=auto
+gradlew text eol=lf
+*.sh text eol=lf
+*.bat text eol=crlf
+
+# Arquivos binarios
+*.png binary
+*.jpg binary
+*.webp binary
+*.pdf binary
+*.jar binary

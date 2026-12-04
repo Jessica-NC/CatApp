@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="900" viewBox="0 0 1700 900">
+<defs><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" refX="13" refY="8" orient="auto"><path d="M0,1 L14,8 L0,15 z" fill="#cf6a12"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="850.0" y="52" font-size="34" font-weight="bold" fill="#4e2a00" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif">Fluxo de navegação do CatApp</text>
+<rect x="60" y="330" width="380" height="220" rx="22" fill="#fff1e0" stroke="#cf6a12" stroke-width="3"/>
+<text x="250.0" y="380" font-size="28" font-weight="bold" fill="#4e2a00" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif">Tela 1 – Início</text>
+<text x="250.0" y="426" font-size="19" font-weight="normal" fill="#4e2a00" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif">Boas-vindas e cards dos pets</text>
+<text x="250.0" y="456" font-size="19" font-weight="normal" fill="#4e2a00" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif">[Registro do Pet]</text>
+<rect x="660" y="330" width="380" height="220" rx="22" fill="#fff1e0" stroke="#cf6a12" stroke-width="3"/>
+<text x="850.0" y="380" font-size="28" font-weight="bold" fill="#4e2a00" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif">Tela 2 – Pet</text>
+<text x="850.0" y="426" font-size="19" font-weight="normal" fill="#4e2a00" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif">Dados do pet e [Cadastro do pet]</text>
+<text x="850.0" y="456" font-size="19" font-weight="normal" fill="#4e2a00" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif">Alimentação, Caixa de Areia</text>
+<text x="850.0" y="486" font-size="19" font-weight="normal" fill="#4e2a00" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif">e Saúde na mesma tela</text>
+<rect x="1260" y="150" width="380" height="220" rx="22" fill="#fff1e0" stroke="#cf6a12" stroke-width="3"/>
+<text x="1450.0" y="200" font-size="28" font-weight="bold" fill="#4e2a00" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif">Tela 3 – Cadastro do Pet</text>
+<text x="1450.0" y="246" font-size="19" font-weight="normal" fill="#4e2a00" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif">Nome, sexo, idade, raça, foto</text>
+<text x="1450.0" y="276" font-size="19" font-weight="normal" fill="#4e2a00" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif">[Cancelar] [Salvar]</text>
+<text x="1450.0" y="306" font-size="19" font-weight="normal" fill="#4e2a00" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif">[Excluir registro do pet]</text>
+<rect x="1260" y="560" width="380" height="220" rx="22" fill="#fff1e0" stroke="#cf6a12" stroke-width="3"/>
+<text x="1450.0" y="610" font-size="28" font-weight="bold" fill="#4e2a00" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif">Tela 4 – Gerenciar vida</text>
+<text x="1450.0" y="656" font-size="19" font-weight="normal" fill="#4e2a00" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif">Abas Alimentação,</text>
+<text x="1450.0" y="686" font-size="19" font-weight="normal" fill="#4e2a00" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif">Caixa de Areia e Saúde</text>
+<text x="1450.0" y="716" font-size="19" font-weight="normal" fill="#4e2a00" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif">Cadastrar, editar, excluir</text>
+<path d="M444,420 L656,420" fill="none" stroke="#cf6a12" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="660.0,420.0 643.8,427.8 643.8,412.2" fill="#cf6a12"/>
+<text x="550" y="404" font-size="19" font-weight="600" fill="#cf6a12" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif">toca no card</text>
+<path d="M200,326 C200,180 700,120 1256,200" fill="none" stroke="#cf6a12" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="1260.0,200.6 1242.8,206.0 1245.0,190.5" fill="#cf6a12"/>
+<text x="560" y="150" font-size="19" font-weight="600" fill="#cf6a12" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif">Registro do Pet (novo)</text>
+<path d="M1044,380 L1256,300" fill="none" stroke="#cf6a12" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="1259.7,298.6 1247.3,311.6 1241.8,297.0" fill="#cf6a12"/>
+<text x="1100" y="378" font-size="19" font-weight="600" fill="#cf6a12" text-anchor="start" font-family="Segoe UI, Roboto, Arial, sans-serif">Cadastro do pet</text>
+<path d="M1044,500 L1256,600" fill="none" stroke="#cf6a12" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="1259.6,601.7 1241.6,601.9 1248.3,587.7" fill="#cf6a12"/>
+<text x="1090" y="570" font-size="19" font-weight="600" fill="#cf6a12" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif">Abrir ›</text>
+<text x="850.0" y="800" font-size="19" font-weight="normal" fill="#9a7a55" text-anchor="middle" font-style="italic" font-family="Segoe UI, Roboto, Arial, sans-serif">Salvar, Cancelar e Excluir fecham o cadastro; a seta Voltar volta à tela anterior; excluir leva ao Início.</text>
+<text x="850.0" y="870" font-size="20" font-weight="normal" fill="#9a7a55" text-anchor="middle" font-style="italic" font-family="Segoe UI, Roboto, Arial, sans-serif">A barra de baixo (casinha) leva ao Início em qualquer tela. Os dados ficam no banco SQLite do aparelho.</text>
+</svg>
